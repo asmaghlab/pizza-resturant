@@ -1,0 +1,136 @@
+* {
+  font-family: "Amatic SC", sans-serif;
+  padding: 0px;
+  margin: 0%;
+  box-sizing: border-box;
+  transition: all 0.5s;
+}
+header {
+  background: linear-gradient(rgba(0, 0, 0, 0.5)), url(images/pizza.jpg);
+  height: 90vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+nav {
+  background-color: black;
+  opacity: 0.6;
+  color: white;
+}
+nav:hover {
+  opacity: 1;
+}
+nav ul li {
+  padding: 8px 16px;
+}
+nav ul li:hover {
+  color: #000 !important;
+  background-color: #ccc !important;
+}
+nav ul li a {
+  text-decoration: none;
+  color: white;
+}
+nav ul li:hover a {
+  color: black;
+}
+.title h1 {
+  font-size: 90px;
+}
+.title p a {
+  line-height: 54px;
+}
+.title p:hover {
+  background-color: #ccc !important;
+}
+.title p:hover a {
+  color: #000 !important;
+}
+.empty {
+  height: 10vh;
+}
+.menu {
+  min-height: 100vh;
+}
+
+.menu {
+  h2 {
+    font-size: 64px;
+  }
+}
+
+.content {
+  min-height: 110vh;
+}
+/* bs....  */
+.bs-border-radius {
+  border-radius: 0% !important;
+}
+
+.bs-link-color {
+  color: white !important;
+}
+.bs-body-bg.active {
+  background-color: red !important;
+
+  border: none !important;
+}
+.bs-body-bg.active:focus {
+  background-color: transparent;
+  border: none;
+}
+
+.bs-body-bg:hover {
+  border: none;
+}
+
+.bs-secondary-bg {
+  border: black !important;
+}
+
+.nav-tabs {
+  justify-content: space-evenly;
+  padding: 20px;
+  background-color: black;
+  font-size: 50px;
+}
+.nav-tabs .nav-link:hover {
+  border: none !important;
+}
+
+/***** about *****/
+
+#about {
+  min-height: 100vh;
+  background-color: #8b5f5b !important;
+}
+
+section h2 {
+  font-size: 64px;
+}
+#about .img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+}
+
+/***** End about *****/
+/***** contact *****/  
+#contact{
+    min-height: 100vh;
+    background-color: #6C7A81;
+}
+
+
+
+
+/***** End contact *****/
+
+@media (max-width: 600px) {
+  nav {
+    display: none;
+  }
+  .title h1 {
+    font-size: 70px;
+  }
+}
